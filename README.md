@@ -12,7 +12,7 @@ The haunting is a complaint, and the ending is usually an apology.
 - The most atmospheric: The Woman at the Window
   https://jadekoi.com/stories/the-woman-at-the-window/
 - The strangest: The Fox Spirit, Nine Tails
-  https://jadekoi.com/stories/the-fox-spirit-nine-tails/
+  https://jadekoi.com/stories/the-fox-spirit-who-lives-in-stories/
 
 ## What to expect
 
